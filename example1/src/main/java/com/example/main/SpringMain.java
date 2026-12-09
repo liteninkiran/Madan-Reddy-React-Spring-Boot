@@ -8,14 +8,7 @@ public class SpringMain {
 
     static void main(String[] args) {
         var context = new AnnotationConfigApplicationContext(ProjectConfig.class);
-
-        Vehicle audiVehicle = context.getBean("audiVehicle", Vehicle.class);
-        System.out.println("Vehicle name from Spring Context is: " + audiVehicle.getName());
-
-        Vehicle hondaVehicle = context.getBean("hondaVehicle", Vehicle.class);
-        System.out.println("Vehicle name from Spring Context is: " + hondaVehicle.getName());
-
-        Vehicle ferrariVehicle = context.getBean("ferrariVehicle", Vehicle.class);
-        System.out.println("Vehicle name from Spring Context is: " + ferrariVehicle.getName());
+        Vehicle vehicle = context.getBean(Vehicle.class);
+        System.out.println("Primary Vehicle name from Spring Context is: " + vehicle.getName());
     }
 }
