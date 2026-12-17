@@ -9,6 +9,7 @@ public class SpringMain {
     static void main(String[] args) {
         var context = new AnnotationConfigApplicationContext(ProjectConfig.class);
         Vehicle vehicle = context.getBean(Vehicle.class);
-        System.out.println("Primary Vehicle name from Spring Context is: " + vehicle.getName());
+        System.out.println("Component Vehicle name from Spring Context is: " + vehicle.getName());
+        vehicle.sayHello();
     }
 }
